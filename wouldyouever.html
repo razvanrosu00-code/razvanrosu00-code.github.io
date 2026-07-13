@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Would You Ever — Swipe Voting Game: Would You Rather & Never Have I Ever | Rosu Studio</title>
+  <meta name="description" content="Would You Ever is a swipe voting game for Android: answer Would You Rather and Never Have I Ever questions with a swipe, then see how the global community voted. Anonymous by design. Coming soon to Google Play.">
+  <meta name="google-site-verification" content="tO8devQjAhPxuHpoqpSf0YH9aqlecBzkyjVMnAezQ7E">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://rosustudio.net/wouldyouever.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rosustudio.net/wouldyouever.html">
+  <meta property="og:title" content="Would You Ever — Swipe Voting Game">
+  <meta property="og:description" content="Would You Rather & Never Have I Ever, answered with a swipe — then see the world's answer in live percentages. Coming soon to Google Play.">
+  <meta property="og:image" content="https://rosustudio.net/og-image.png">
+  <meta property="og:site_name" content="Rosu Studio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Would You Ever — Swipe Voting Game">
+  <meta name="twitter:description" content="Swipe to vote on Would You Rather & Never Have I Ever questions and see global percentages. Coming soon.">
+  <meta name="twitter:image" content="https://rosustudio.net/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Would You Ever",
+    "operatingSystem": "ANDROID",
+    "applicationCategory": "GameApplication",
+    "author": { "@type": "Organization", "name": "Rosu Studio", "url": "https://rosustudio.net" },
+    "url": "https://rosustudio.net/wouldyouever.html",
+    "description": "Swipe voting game with Would You Rather and Never Have I Ever questions — vote and see the global community's percentages. In development, coming soon to Google Play."
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-accent="wouldyouever">
+
+  <!-- ================= NAV ================= -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Rosu Studio home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="nvG" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF6B70"/><stop offset="100%" stop-color="#C4363B"/></linearGradient></defs><path d="M12 8 H25 V56 H12 Z" fill="url(#nvG)"/><path d="M25 8 H36 C44.837 8 52 15.163 52 24 C52 32.837 44.837 40 36 40 H25 V29 H36 C38.761 29 41 26.761 41 24 C41 21.239 38.761 19 36 19 H25 Z" fill="url(#nvG)"/><path d="M33.5 40 H45 L56 56 H42.5 Z" fill="url(#nvG)"/></svg>
+        Rosu&nbsp;<em>Studio</em>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav__dropdown-wrap">
+          <button class="nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+            Apps
+            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <ul class="nav__dropdown" role="menu">
+            <li><a href="streaklife.html" role="menuitem"><span class="dot dot--sl"></span>StreakLife</a></li>
+            <li><a href="wouldyouever.html" role="menuitem"><span class="dot dot--wye"></span>Would You Ever</a></li>
+            <li><a href="guessthepercent.html" role="menuitem"><span class="dot dot--gtp"></span>Guess the Percent</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="legal.html">Legal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="index.html#apps" class="btn btn--red nav__cta" style="padding:9px 20px;font-size:0.82rem;">Our Apps</a>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav__mobile" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <span class="nav__mobile-group">Apps</span>
+      <a href="streaklife.html"><span class="dot dot--sl"></span>StreakLife</a>
+      <a href="wouldyouever.html"><span class="dot dot--wye"></span>Would You Ever</a>
+      <a href="guessthepercent.html"><span class="dot dot--gtp"></span>Guess the Percent</a>
+      <span class="nav__mobile-group">Studio</span>
+      <a href="about.html">About</a>
+      <a href="legal.html">Legal</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="section" style="min-height:92svh;display:flex;align-items:center;padding-top:calc(var(--nav-h) + 40px);" aria-label="Would You Ever intro">
+      <div class="backdrop">
+        <div class="orb orb--accent"></div>
+        <div class="orb orb--low"></div>
+      </div>
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="split">
+          <div>
+            <span class="status reveal">In development · coming soon</span>
+            <h1 class="display-xl reveal mt-3" style="--d:0.08s;">
+              Would You <span class="grad-accent">Ever</span>?
+            </h1>
+            <p class="lead reveal mt-2" style="--d:0.14s;">
+              Would You Rather. Never Have I Ever. One swipe to answer — and then the reveal:
+              how did the rest of the world vote? Every question becomes a tiny window into
+              how people really think.
+            </p>
+            <div class="stack-actions mt-4 reveal" style="--d:0.22s;">
+              <span class="store-soon" aria-disabled="true" title="Store link will be added at launch">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 20.5L14 12 3 3.5V20.5Z" fill="currentColor"/><path d="M16 10L4 3.5L14 12L4 20.5L16 14L18.5 12.5L16 10Z" fill="currentColor" opacity="0.6"/></svg>
+                <span>Coming soon to<strong>Google Play</strong></span>
+              </span>
+              <a href="#features" class="btn btn--ghost">How it works</a>
+            </div>
+            <p class="reveal mt-3" style="--d:0.28s;font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.1em;color:var(--text-3);">
+              ANDROID · ANONYMOUS BY DESIGN · GLOBAL RESULTS
+            </p>
+          </div>
+
+          <div class="reveal reveal--right" style="display:flex;justify-content:center;">
+            <div class="phone">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <div class="shot">
+                  <div class="shot__icon" aria-hidden="true">🤔</div>
+                  <div class="shot__label">Would You Ever — swipe screen<br>app screenshot</div>
+                  <span class="shot__todo">[TODO: screenshot 1080×2400]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section section--raised" id="features" aria-labelledby="wye-features">
+      <div class="container">
+        <div class="center" style="max-width:620px;margin-inline:auto;margin-bottom:56px;">
+          <p class="eyebrow reveal">Features</p>
+          <h2 class="display-lg reveal mt-2" id="wye-features" style="--d:0.08s;">Vote with a swipe.<br>See the whole world answer.</h2>
+        </div>
+        <div class="grid-3">
+          <div class="tile reveal">
+            <div class="tile__icon" aria-hidden="true">👆</div>
+            <div class="tile__title">Swipe to vote</div>
+            <p class="tile__desc">No menus, no forms. Read the question, swipe your answer, move to the next one.</p>
+          </div>
+          <div class="tile reveal" style="--d:0.08s;">
+            <div class="tile__icon" aria-hidden="true">🎭</div>
+            <div class="tile__title">Two classic games</div>
+            <p class="tile__desc">Would You Rather and Never Have I Ever — the party questions everyone knows, in one app.</p>
+          </div>
+          <div class="tile reveal" style="--d:0.16s;">
+            <div class="tile__icon" aria-hidden="true">🌍</div>
+            <div class="tile__title">Global percentages</div>
+            <p class="tile__desc">After you vote, see exactly what percentage of the community picked each side.</p>
+          </div>
+          <div class="tile reveal">
+            <div class="tile__icon" aria-hidden="true">🕶️</div>
+            <div class="tile__title">Anonymous by design</div>
+            <p class="tile__desc">No account, no profile, no personal data — votes are stored only as anonymous aggregates.</p>
+          </div>
+          <div class="tile reveal" style="--d:0.08s;">
+            <div class="tile__icon" aria-hidden="true">♾️</div>
+            <div class="tile__title">Endless deck</div>
+            <p class="tile__desc">A continuous stream of questions to swipe through — perfect for queues, breaks and parties.</p>
+          </div>
+          <div class="tile reveal" style="--d:0.16s;">
+            <div class="tile__icon" aria-hidden="true">⚡</div>
+            <div class="tile__title">Instant start</div>
+            <p class="tile__desc">Open the app and play. No onboarding walls, no sign-up screens between you and the fun.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section" aria-labelledby="wye-how">
+      <div class="container">
+        <div class="split split--flip">
+          <div>
+            <p class="eyebrow reveal">The loop</p>
+            <h2 class="display-lg reveal mt-2" id="wye-how" style="--d:0.08s;">Three seconds<br>per question.</h2>
+            <div class="mt-4">
+              <div class="frow reveal">
+                <div class="frow__icon" aria-hidden="true">1</div>
+                <div>
+                  <div class="frow__title">Read the question</div>
+                  <p class="frow__desc">"Would you rather…" or "Never have I ever…" — short, sharp and sometimes uncomfortable.</p>
+                </div>
+              </div>
+              <div class="frow reveal" style="--d:0.1s;">
+                <div class="frow__icon" aria-hidden="true">2</div>
+                <div>
+                  <div class="frow__title">Swipe your answer</div>
+                  <p class="frow__desc">One flick of the thumb casts your vote. No overthinking allowed.</p>
+                </div>
+              </div>
+              <div class="frow reveal" style="--d:0.2s;">
+                <div class="frow__icon" aria-hidden="true">3</div>
+                <div>
+                  <div class="frow__title">See the world's answer</div>
+                  <p class="frow__desc">The community's percentages appear instantly. Are you with the majority — or on the weird side?</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal reveal--left" style="display:flex;justify-content:center;">
+            <div class="phone">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <div class="shot">
+                  <div class="shot__icon" aria-hidden="true">🌍</div>
+                  <div class="shot__label">Community results screen<br>app screenshot</div>
+                  <span class="shot__todo">[TODO: screenshot 1080×2400]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DATA & PRIVACY ================= -->
+    <section class="section section--raised section--tight" aria-labelledby="wye-privacy">
+      <div class="container">
+        <div class="card card--static" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;">
+          <div style="max-width:60ch;">
+            <h2 class="display-sm" id="wye-privacy" style="margin-bottom:10px;">No profile. No personal data.</h2>
+            <p class="muted" style="font-size:0.93rem;">
+              Would You Ever uses <strong style="color:var(--text);">Firebase Anonymous Authentication</strong> —
+              a random anonymous ID, never your name or email. Votes are stored only as
+              <strong style="color:var(--text);">aggregated totals</strong>. There is nothing personal to leak,
+              because nothing personal is collected.
+            </p>
+          </div>
+          <a href="legal.html#wouldyouever-privacy" class="btn btn--ghost">Read the privacy policy <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ARTICLE (SEO) ================= -->
+    <section class="section" aria-labelledby="wye-article">
+      <div class="container">
+        <p class="eyebrow reveal">Why Would You Ever</p>
+        <h2 class="display-lg reveal mt-2" id="wye-article" style="--d:0.08s;">The oldest party games,<br>finally with real answers.</h2>
+        <article class="prose mt-4 reveal" style="--d:0.12s;">
+          <p>
+            Everyone has played <strong>Would You Rather</strong> and <strong>Never Have I
+            Ever</strong>. What no round of either game has ever had is data: when you pick "lose
+            the ability to lie" over "believe everything you're told", you never find out how many
+            other people made the same call. <strong>Would You Ever</strong> exists to answer
+            exactly that question.
+          </p>
+          <h3>The reveal is the game</h3>
+          <p>
+            The swipe is fun, but the moment that keeps you playing is the reveal — the global
+            percentage that appears after every vote. Sometimes you're with the crowd. Sometimes
+            you learn that only a sliver of the community sees it your way. Either outcome is
+            interesting, and the next question is one swipe away.
+          </p>
+          <h3>Anonymous, on purpose</h3>
+          <p>
+            A game built on honest answers only works if answering is safe. That's why Would You
+            Ever has no accounts, no usernames and no profiles. The app uses Firebase Anonymous
+            Authentication — a random identifier that isn't tied to your name, email or anything
+            else about you — and your votes only ever exist as part of aggregated community
+            totals. Details are in the <a href="legal.html#wouldyouever-privacy">privacy policy</a>.
+          </p>
+          <h3>Coming soon</h3>
+          <p>
+            Would You Ever is in active development and approaching launch on Google Play. The
+            store link will appear here the moment it's live. Until then, you can
+            <a href="contact.html">get in touch</a> with the developer or explore the studio's
+            other apps, <a href="streaklife.html">StreakLife</a> and
+            <a href="guessthepercent.html">Guess the Percent</a>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section section--tight" aria-labelledby="wye-cta">
+      <div class="container">
+        <div class="cta reveal">
+          <h2 class="display-md" id="wye-cta">Which side are you on?</h2>
+          <p>Would You Ever is in development and coming soon to Google Play.</p>
+          <div class="cta__actions">
+            <span class="store-soon" aria-disabled="true" title="Store link will be added at launch">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 20.5L14 12 3 3.5V20.5Z" fill="currentColor"/><path d="M16 10L4 3.5L14 12L4 20.5L16 14L18.5 12.5L16 10Z" fill="currentColor" opacity="0.6"/></svg>
+              <span>Coming soon to<strong>Google Play</strong></span>
+            </span>
+            <a href="contact.html" class="btn btn--ghost">Contact the developer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="nav__logo" aria-label="Rosu Studio home">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ftG" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF6B70"/><stop offset="100%" stop-color="#C4363B"/></linearGradient></defs><path d="M12 8 H25 V56 H12 Z" fill="url(#ftG)"/><path d="M25 8 H36 C44.837 8 52 15.163 52 24 C52 32.837 44.837 40 36 40 H25 V29 H36 C38.761 29 41 26.761 41 24 C41 21.239 38.761 19 36 19 H25 Z" fill="url(#ftG)"/><path d="M33.5 40 H45 L56 56 H42.5 Z" fill="url(#ftG)"/></svg>
+            Rosu&nbsp;<em>Studio</em>
+          </a>
+          <p class="footer__tagline">Independent one-person studio from Romania. Android apps built with Flutter, designed with intent.</p>
+        </div>
+        <div>
+          <div class="footer__col-title">Apps</div>
+          <ul class="footer__links">
+            <li><a href="streaklife.html"><span class="dot dot--sl"></span>StreakLife</a></li>
+            <li><a href="wouldyouever.html"><span class="dot dot--wye"></span>Would You Ever</a></li>
+            <li><a href="guessthepercent.html"><span class="dot dot--gtp"></span>Guess the Percent</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Legal</div>
+          <ul class="footer__links">
+            <li><a href="legal.html">Legal hub</a></li>
+            <li><a href="legal.html#wouldyouever-privacy">Would You Ever privacy</a></li>
+            <li><a href="legal.html#wouldyouever-terms">Terms of service</a></li>
+            <li><a href="legal.html#wouldyouever-refund">Refund policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Rosu Studio. All rights reserved.</span>
+        <span><span class="roșu">roșu</span> means red · made in Romania by Răzvan Roșu</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

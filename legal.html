@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Legal Hub — Terms, Privacy & Refund Policies | Rosu Studio</title>
+  <meta name="description" content="All legal documents for Rosu Studio apps in one place: Terms of Service, Privacy Policy and Refund Policy for StreakLife, Would You Ever and Guess the Percent.">
+  <meta name="google-site-verification" content="tO8devQjAhPxuHpoqpSf0YH9aqlecBzkyjVMnAezQ7E">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://rosustudio.net/legal.html">
+  <meta name="robots" content="index,follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rosustudio.net/legal.html">
+  <meta property="og:title" content="Legal Hub — Rosu Studio">
+  <meta property="og:description" content="Terms of Service, Privacy Policies and Refund Policies for all Rosu Studio apps.">
+  <meta property="og:image" content="https://rosustudio.net/og-image.png">
+  <meta property="og:site_name" content="Rosu Studio">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= NAV ================= -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Rosu Studio home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="nvG" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF6B70"/><stop offset="100%" stop-color="#C4363B"/></linearGradient></defs><path d="M12 8 H25 V56 H12 Z" fill="url(#nvG)"/><path d="M25 8 H36 C44.837 8 52 15.163 52 24 C52 32.837 44.837 40 36 40 H25 V29 H36 C38.761 29 41 26.761 41 24 C41 21.239 38.761 19 36 19 H25 Z" fill="url(#nvG)"/><path d="M33.5 40 H45 L56 56 H42.5 Z" fill="url(#nvG)"/></svg>
+        Rosu&nbsp;<em>Studio</em>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav__dropdown-wrap">
+          <button class="nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+            Apps
+            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <ul class="nav__dropdown" role="menu">
+            <li><a href="streaklife.html" role="menuitem"><span class="dot dot--sl"></span>StreakLife</a></li>
+            <li><a href="wouldyouever.html" role="menuitem"><span class="dot dot--wye"></span>Would You Ever</a></li>
+            <li><a href="guessthepercent.html" role="menuitem"><span class="dot dot--gtp"></span>Guess the Percent</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="legal.html">Legal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="index.html#apps" class="btn btn--red nav__cta" style="padding:9px 20px;font-size:0.82rem;">Our Apps</a>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav__mobile" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <span class="nav__mobile-group">Apps</span>
+      <a href="streaklife.html"><span class="dot dot--sl"></span>StreakLife</a>
+      <a href="wouldyouever.html"><span class="dot dot--wye"></span>Would You Ever</a>
+      <a href="guessthepercent.html"><span class="dot dot--gtp"></span>Guess the Percent</a>
+      <span class="nav__mobile-group">Studio</span>
+      <a href="about.html">About</a>
+      <a href="legal.html">Legal</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= HEADER ================= -->
+    <section class="section" style="padding-top:calc(var(--nav-h) + clamp(48px,8vw,96px));padding-bottom:clamp(32px,5vw,56px);">
+      <div class="backdrop"><div class="orb orb--red" style="opacity:0.3;"></div></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <p class="eyebrow reveal">Legal hub</p>
+        <h1 class="display-lg reveal mt-2" style="--d:0.08s;">Everything, stated plainly.</h1>
+        <p class="lead reveal mt-3" style="--d:0.14s;">
+          Terms of Service, Privacy Policy and Refund Policy for every Rosu Studio app — in one
+          place, in plain language. Expand any document below.
+        </p>
+        <p class="reveal mt-2" style="--d:0.2s;font-size:0.85rem;color:var(--text-3);">
+          Questions about any of these documents? Contact us at <span class="todo">[TODO: email contact]</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= STREAKLIFE ================= -->
+    <section class="section section--tight" aria-labelledby="legal-sl" style="padding-top:0;">
+      <div class="container">
+        <div class="legal-app reveal" style="--accent:var(--amber);">
+          <div class="legal-app__head">
+            <div class="app-card__icon" aria-hidden="true">🔥</div>
+            <div>
+              <h2 id="legal-sl">StreakLife</h2>
+              <p style="font-size:0.8rem;color:var(--text-3);">Habit tracker · Firebase Auth (Google Sign-In) + Firestore sync</p>
+            </div>
+            <span class="status">Closed testing</span>
+          </div>
+
+          <!-- ---------- StreakLife · Privacy ---------- -->
+          <details class="legal-doc" id="streaklife-privacy">
+            <summary>
+              Privacy Policy
+              <span class="legal-doc__tag">GDPR</span>
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: StreakLife (Android) and rosustudio.net</p>
+                <p>
+                  Rosu Studio ("we", "our", or "us") operates the rosustudio.net website and the
+                  StreakLife mobile application (the "Service"). This Privacy Policy explains how we
+                  collect, use, and protect your information when you use our Service. By using the
+                  Service, you agree to the collection and use of information in accordance with
+                  this policy.
+                </p>
+
+                <h3>1. Information we collect</h3>
+                <p><strong>Information you provide directly:</strong></p>
+                <ul>
+                  <li><strong>Account information:</strong> when you sign in with Google, we receive your name and email address from Google to create and identify your account.</li>
+                  <li><strong>Habit data:</strong> habits you create, completion logs, streaks, XP and other data you enter into StreakLife.</li>
+                  <li><strong>Contact messages:</strong> if you contact us, we store your name, email and message content to respond to you.</li>
+                </ul>
+                <p><strong>Information collected automatically:</strong></p>
+                <ul>
+                  <li><strong>Usage data:</strong> basic, aggregate app usage information to understand which features are used.</li>
+                  <li><strong>Device information:</strong> device type, operating system version and app version, for crash reporting and compatibility.</li>
+                </ul>
+                <p><strong>Information we do NOT collect:</strong></p>
+                <ul>
+                  <li>We do not collect or store your Google account password.</li>
+                  <li>We do not use advertising networks or third-party tracking pixels in StreakLife.</li>
+                  <li>We do not collect precise location data.</li>
+                  <li>We do not sell your data to any third party.</li>
+                </ul>
+
+                <h3>2. How we use your information</h3>
+                <ul>
+                  <li>Provide, maintain and improve the Service</li>
+                  <li>Authenticate your account and keep your data secure</li>
+                  <li>Sync your habit data across devices via Firebase</li>
+                  <li>Respond to your support requests and messages</li>
+                  <li>Understand app usage to improve features and fix bugs</li>
+                  <li>Operate the leaderboard (your display username and XP total are visible to other users)</li>
+                </ul>
+
+                <h3>3. Data storage and security</h3>
+                <p>
+                  Your habit data is stored securely in Google Firebase Firestore. Firebase encrypts
+                  data in transit (TLS) and at rest. Access is controlled by Firebase Security Rules
+                  that restrict write access to the authenticated account owner. We take reasonable
+                  technical measures to protect your information, but no system is completely
+                  secure. If you become aware of a security issue, please contact us immediately at
+                  <span class="todo">[TODO: email contact]</span>.
+                </p>
+
+                <h3>4. Third-party services</h3>
+                <ul>
+                  <li><strong>Google Firebase</strong> (database, authentication) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+                  <li><strong>Google Sign-In</strong> (authentication) — governed by Google's Privacy Policy</li>
+                </ul>
+                <p>
+                  Our website loads fonts via Google Fonts, which involves your IP address being sent
+                  to Google's servers when pages load.
+                </p>
+
+                <h3>5. Leaderboard and public data</h3>
+                <p>
+                  If you participate in StreakLife's leaderboard, your chosen display username and XP
+                  total are visible to other users of the app. Your full name, email address and
+                  habit details are never shared publicly. You may opt out of the leaderboard by
+                  contacting us.
+                </p>
+
+                <h3>6. Children's privacy</h3>
+                <p>
+                  Our Service is not directed to children under 13. We do not knowingly collect
+                  personal information from children under 13; if we discover such data, we will
+                  delete it promptly. If you are a parent or guardian and believe your child has
+                  used our Service, please contact us.
+                </p>
+
+                <h3>7. Your rights (GDPR — EU/EEA users)</h3>
+                <ul>
+                  <li><strong>Right of access:</strong> request a copy of the personal data we hold about you.</li>
+                  <li><strong>Right to rectification:</strong> request correction of inaccurate data.</li>
+                  <li><strong>Right to erasure:</strong> request deletion of your personal data.</li>
+                  <li><strong>Right to data portability:</strong> request your data in a machine-readable format.</li>
+                  <li><strong>Right to object:</strong> object to processing of your personal data.</li>
+                  <li><strong>Right to withdraw consent:</strong> where processing is based on consent.</li>
+                </ul>
+                <p>
+                  To exercise any of these rights, contact us at <span class="todo">[TODO: email contact]</span>.
+                  We will respond within 30 days. The legal basis for processing is performance of a
+                  contract (providing the app service) and legitimate interest (improving the
+                  service and preventing abuse).
+                </p>
+
+                <h3>8. Data retention</h3>
+                <p>
+                  We retain your account data for as long as your account is active or as needed to
+                  provide the Service. If you delete your account, we will delete your personal data
+                  within 30 days, except where retention is required by law.
+                </p>
+
+                <h3>9. International data transfers</h3>
+                <p>
+                  Your data is stored on Google Firebase servers, which may be located outside your
+                  country of residence, including outside the EU/EEA. Google provides appropriate
+                  safeguards for international transfers as required by GDPR (Standard Contractual
+                  Clauses).
+                </p>
+
+                <h3>10. Changes to this policy</h3>
+                <p>
+                  We may update this Privacy Policy from time to time and will reflect significant
+                  changes by updating the "Last updated" date above.
+                </p>
+
+                <h3>11. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> ·
+                  Website: <a href="contact.html">rosustudio.net/contact</a> ·
+                  Location: Romania, European Union
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <!-- ---------- StreakLife · Terms ---------- -->
+          <details class="legal-doc" id="streaklife-terms">
+            <summary>
+              Terms of Service
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: StreakLife (Android) and rosustudio.net</p>
+                <p>
+                  Please read these Terms of Service ("Terms") carefully before using the StreakLife
+                  mobile application and the rosustudio.net website (together, the "Service")
+                  operated by Rosu Studio. By downloading, installing or using the Service, you
+                  agree to be bound by these Terms.
+                </p>
+
+                <h3>1. Use of the Service</h3>
+                <p>
+                  You must be at least 13 years of age to use StreakLife. You agree to use the
+                  Service only for lawful purposes and in a way that does not infringe the rights of
+                  others. You are responsible for maintaining the confidentiality of the Google
+                  account credentials used to access StreakLife.
+                </p>
+
+                <h3>2. Accounts</h3>
+                <p>
+                  When you create an account using Google Sign-In, you provide us access to your
+                  basic Google profile (name and email) for account identification. You are
+                  responsible for all activity under your account. We reserve the right to terminate
+                  or suspend accounts that violate these Terms, engage in abusive behavior, or
+                  attempt to manipulate the leaderboard or other users.
+                </p>
+
+                <h3>3. Virtual currency and in-app items</h3>
+                <p>
+                  StreakLife includes a virtual currency called "Flames", earned by completing
+                  habits and spendable in the in-app Shop to unlock avatar items.
+                </p>
+                <ul>
+                  <li>Flames have no real-world monetary value and cannot be exchanged for cash.</li>
+                  <li>Flames are non-transferable between accounts.</li>
+                  <li>We may modify the in-app economy, item availability and earning rates at any time.</li>
+                  <li>In-app items are licenses, not ownership — they may be modified or removed for legal, technical or service-continuity reasons.</li>
+                </ul>
+
+                <h3>4. User content</h3>
+                <p>
+                  You retain ownership of the habit names and data you create. By using the Service,
+                  you grant us a limited license to store and process this data to provide the
+                  Service. Your leaderboard display username is visible to other users — do not use
+                  offensive, impersonating or inappropriate usernames; we may change or remove
+                  usernames that violate this policy.
+                </p>
+
+                <h3>5. Intellectual property</h3>
+                <p>
+                  The Service and all its original content, features, design, code and functionality
+                  are owned by Rosu Studio and protected by copyright, trademark and other
+                  intellectual property laws. The StreakLife name and associated branding are
+                  trademarks of Rosu Studio.
+                </p>
+
+                <h3>6. Prohibited conduct</h3>
+                <ul>
+                  <li>Using automated scripts, bots or other tools to interact with the Service</li>
+                  <li>Attempting unauthorized access to any part of the Service or its backend</li>
+                  <li>Manipulating the leaderboard, XP system or streaks through dishonest means</li>
+                  <li>Impersonating another user or Rosu Studio</li>
+                  <li>Reverse-engineering, decompiling or disassembling the app</li>
+                  <li>Using the Service for commercial purposes without prior written consent</li>
+                </ul>
+
+                <h3>7. Disclaimer of warranties</h3>
+                <p>
+                  The Service is provided "as is" and "as available", without warranties of any
+                  kind, express or implied. We do not warrant that the Service will be
+                  uninterrupted, error-free or secure.
+                </p>
+
+                <h3>8. Limitation of liability</h3>
+                <p>
+                  To the maximum extent permitted by law, Rosu Studio shall not be liable for any
+                  indirect, incidental, special, consequential or punitive damages arising from your
+                  use of or inability to use the Service. Our total liability shall not exceed the
+                  amount you paid us in the 12 months prior to the claim.
+                </p>
+
+                <h3>9. Service availability and changes</h3>
+                <p>
+                  We may modify, suspend or discontinue any part of the Service at any time. We may
+                  update these Terms at any time; continued use after changes constitutes acceptance.
+                </p>
+
+                <h3>10. Governing law</h3>
+                <p>
+                  These Terms are governed by the laws of Romania. Any disputes shall be resolved in
+                  the competent courts of Romania. If you are an EU consumer, you also benefit from
+                  mandatory provisions of the law of your country of residence.
+                </p>
+
+                <h3>11. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> ·
+                  Website: <a href="contact.html">rosustudio.net/contact</a>
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <!-- ---------- StreakLife · Refund ---------- -->
+          <details class="legal-doc" id="streaklife-refund">
+            <summary>
+              Refund Policy
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: StreakLife (Android)</p>
+
+                <h3>1. Free app</h3>
+                <p>
+                  StreakLife is currently free to download and use. The core features — habit
+                  tracking, streaks, XP, the leaderboard and avatar customization — are available at
+                  no charge, with no subscription required. The "Flames" virtual currency is earned
+                  by completing habits; as of this writing, Flames are not available for direct
+                  purchase.
+                </p>
+
+                <h3>2. In-app purchases (if introduced)</h3>
+                <p>
+                  If Rosu Studio introduces optional paid features or in-app purchases in the
+                  future, all purchases made through the Google Play Store are processed by Google,
+                  and Google's standard refund policy applies: you may request a refund within 48
+                  hours of purchase directly through Google Play.
+                </p>
+                <ol>
+                  <li>Open the Google Play Store app</li>
+                  <li>Tap your profile icon → "Payments &amp; subscriptions" → "Budget &amp; history"</li>
+                  <li>Find the transaction and tap "Refund"</li>
+                </ol>
+                <p>
+                  Alternatively, visit
+                  <a href="https://play.google.com/store/account/orderhistory" target="_blank" rel="noopener">play.google.com/store/account/orderhistory</a>.
+                </p>
+                <p><strong>We support refunds for:</strong></p>
+                <ul>
+                  <li>Accidental purchases made within 48 hours</li>
+                  <li>Purchases that did not deliver the promised content due to a technical error</li>
+                  <li>Duplicate charges for the same purchase</li>
+                </ul>
+                <p><strong>We do not offer refunds for:</strong></p>
+                <ul>
+                  <li>Purchases where virtual items have already been consumed or used</li>
+                  <li>Requests made more than 14 days after purchase (unless required by law)</li>
+                  <li>Dissatisfaction after the item was delivered as described</li>
+                  <li>Account suspension due to Terms of Service violations</li>
+                </ul>
+
+                <h3>3. Virtual currency and items</h3>
+                <p>
+                  Flames and virtual items are not refundable once spent or used. If a technical
+                  issue deducts Flames without delivering an item, contact us and we will
+                  investigate and correct it. Virtual items have no real-world monetary value.
+                </p>
+
+                <h3>4. EU consumer rights</h3>
+                <p>
+                  If you are an EU consumer, you may have a 14-day right of withdrawal for digital
+                  content purchases, unless the content has been accessed or consumed after explicit
+                  consent and acknowledgment that the right of withdrawal is waived upon delivery.
+                  This policy does not override your statutory rights.
+                </p>
+
+                <h3>5. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> — subject line "Refund
+                  Request". Include your Google account email, the item purchased, the purchase date
+                  and a brief description of the issue.
+                </p>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- ================= WOULD YOU EVER ================= -->
+        <div class="legal-app reveal" style="--accent:var(--violet);">
+          <div class="legal-app__head">
+            <div class="app-card__icon" aria-hidden="true">🤔</div>
+            <div>
+              <h2 id="legal-wye">Would You Ever</h2>
+              <p style="font-size:0.8rem;color:var(--text-3);">Swipe voting game · Firebase Anonymous Auth, aggregated votes only</p>
+            </div>
+            <span class="status">In development</span>
+          </div>
+
+          <!-- ---------- WYE · Privacy ---------- -->
+          <details class="legal-doc" id="wouldyouever-privacy">
+            <summary>
+              Privacy Policy
+              <span class="legal-doc__tag">GDPR</span>
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: Would You Ever (Android) — effective at app launch</p>
+                <p>
+                  Rosu Studio ("we", "our", or "us") operates the Would You Ever mobile application
+                  (the "Service"). Would You Ever is designed to be anonymous: it has no accounts,
+                  no profiles and collects no personal data.
+                </p>
+
+                <h3>1. Information we collect</h3>
+                <ul>
+                  <li><strong>Anonymous identifier:</strong> the app uses Firebase Anonymous Authentication, which assigns a random identifier to your installation. This identifier is not linked to your name, email address or any other personal information.</li>
+                  <li><strong>Aggregated votes:</strong> when you vote on a question, your vote is added to the community's aggregated totals. Individual votes are not associated with any personal identity.</li>
+                </ul>
+                <p><strong>Information we do NOT collect:</strong></p>
+                <ul>
+                  <li>No name, email address or account credentials</li>
+                  <li>No precise location data</li>
+                  <li>No contacts, photos or files</li>
+                  <li>We do not sell any data to third parties</li>
+                </ul>
+
+                <h3>2. How we use information</h3>
+                <ul>
+                  <li>Compute and display community voting percentages</li>
+                  <li>Prevent duplicate voting and abuse (via the anonymous identifier)</li>
+                  <li>Operate, maintain and improve the Service</li>
+                </ul>
+
+                <h3>3. Third-party services</h3>
+                <ul>
+                  <li><strong>Google Firebase</strong> (anonymous authentication, data storage) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+                </ul>
+
+                <h3>4. Data retention and deletion</h3>
+                <p>
+                  Aggregated vote totals contain no personal data and are retained to power the
+                  community results feature. The anonymous identifier is removed when you uninstall
+                  the app or clear its data. To request deletion of data associated with your
+                  anonymous identifier, contact us at <span class="todo">[TODO: email contact]</span>.
+                </p>
+
+                <h3>5. Children's privacy</h3>
+                <p>
+                  The Service is not directed to children under 13, and we do not knowingly collect
+                  personal information from anyone, including children.
+                </p>
+
+                <h3>6. Your rights (GDPR — EU/EEA users)</h3>
+                <p>
+                  Because the Service does not collect personal data, most GDPR data-subject
+                  requests do not apply. You nevertheless retain all rights under GDPR, and can
+                  direct any privacy question or request to
+                  <span class="todo">[TODO: email contact]</span>. We will respond within 30 days.
+                </p>
+
+                <h3>7. Changes to this policy</h3>
+                <p>
+                  We may update this Privacy Policy from time to time — including before the app's
+                  public launch — and will reflect changes by updating the "Last updated" date above.
+                </p>
+
+                <h3>8. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> ·
+                  Website: <a href="contact.html">rosustudio.net/contact</a> ·
+                  Location: Romania, European Union
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <!-- ---------- WYE · Terms ---------- -->
+          <details class="legal-doc" id="wouldyouever-terms">
+            <summary>
+              Terms of Service
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: Would You Ever (Android) — effective at app launch</p>
+                <p>
+                  Please read these Terms of Service ("Terms") carefully before using the Would You
+                  Ever mobile application (the "Service") operated by Rosu Studio. By downloading,
+                  installing or using the Service, you agree to be bound by these Terms.
+                </p>
+
+                <h3>1. Use of the Service</h3>
+                <p>
+                  You must be at least 13 years of age to use Would You Ever. You agree to use the
+                  Service only for lawful purposes and in a way that does not infringe the rights of
+                  others or restrict their use of the Service.
+                </p>
+
+                <h3>2. Voting integrity</h3>
+                <p>
+                  The community results feature depends on honest, organic votes. You agree not to
+                  use automated tools, multiple installations or any other technique to manipulate
+                  vote totals or community percentages.
+                </p>
+
+                <h3>3. Intellectual property</h3>
+                <p>
+                  The Service and all its original content, features, design, code and functionality
+                  are owned by Rosu Studio and protected by copyright, trademark and other
+                  intellectual property laws. You may not copy, modify, distribute or
+                  reverse-engineer any part of the Service without prior written permission.
+                </p>
+
+                <h3>4. Prohibited conduct</h3>
+                <ul>
+                  <li>Using automated scripts, bots or other tools to interact with the Service</li>
+                  <li>Attempting unauthorized access to any part of the Service or its backend</li>
+                  <li>Manipulating community vote totals through dishonest means</li>
+                  <li>Reverse-engineering, decompiling or disassembling the app</li>
+                  <li>Using the Service for commercial purposes without prior written consent</li>
+                </ul>
+
+                <h3>5. Disclaimer of warranties</h3>
+                <p>
+                  The Service is provided "as is" and "as available", without warranties of any
+                  kind, express or implied. Community voting percentages reflect user submissions
+                  and are provided for entertainment; we make no representation as to their
+                  statistical validity.
+                </p>
+
+                <h3>6. Limitation of liability</h3>
+                <p>
+                  To the maximum extent permitted by law, Rosu Studio shall not be liable for any
+                  indirect, incidental, special, consequential or punitive damages arising from your
+                  use of or inability to use the Service.
+                </p>
+
+                <h3>7. Service availability and changes</h3>
+                <p>
+                  We may modify, suspend or discontinue any part of the Service at any time. We may
+                  update these Terms at any time; continued use after changes constitutes acceptance.
+                </p>
+
+                <h3>8. Governing law</h3>
+                <p>
+                  These Terms are governed by the laws of Romania. Any disputes shall be resolved in
+                  the competent courts of Romania. If you are an EU consumer, you also benefit from
+                  mandatory provisions of the law of your country of residence.
+                </p>
+
+                <h3>9. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> ·
+                  Website: <a href="contact.html">rosustudio.net/contact</a>
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <!-- ---------- WYE · Refund ---------- -->
+          <details class="legal-doc" id="wouldyouever-refund">
+            <summary>
+              Refund Policy
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: Would You Ever (Android) — effective at app launch</p>
+
+                <h3>1. Free app</h3>
+                <p>
+                  Would You Ever is free to download and play.
+                  <span class="todo">[TODO: confirmă monetizarea Would You Ever — există achiziții in-app / abonamente / reclame?]</span>
+                </p>
+
+                <h3>2. In-app purchases (if introduced)</h3>
+                <p>
+                  If optional paid features or in-app purchases are introduced, all purchases made
+                  through the Google Play Store are processed by Google, and Google's standard
+                  refund policy applies: you may request a refund within 48 hours of purchase
+                  directly through Google Play, via "Payments &amp; subscriptions" in the Play Store
+                  app or at
+                  <a href="https://play.google.com/store/account/orderhistory" target="_blank" rel="noopener">play.google.com/store/account/orderhistory</a>.
+                </p>
+
+                <h3>3. EU consumer rights</h3>
+                <p>
+                  If you are an EU consumer, you may have a 14-day right of withdrawal for digital
+                  content purchases, unless the content has been accessed or consumed after explicit
+                  consent. This policy does not override your statutory rights.
+                </p>
+
+                <h3>4. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> ·
+                  Website: <a href="contact.html">rosustudio.net/contact</a>
+                </p>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- ================= GUESS THE PERCENT ================= -->
+        <div class="legal-app reveal" style="--accent:var(--teal);">
+          <div class="legal-app__head">
+            <div class="app-card__icon" aria-hidden="true">📊</div>
+            <div>
+              <h2 id="legal-gtp">Guess the Percent</h2>
+              <p style="font-size:0.8rem;color:var(--text-3);">Daily trivia game · no accounts · AdMob (UMP consent) + Firebase Analytics</p>
+            </div>
+            <span class="status">In development</span>
+          </div>
+
+          <!-- ---------- GTP · Privacy ---------- -->
+          <details class="legal-doc" id="guessthepercent-privacy">
+            <summary>
+              Privacy Policy
+              <span class="legal-doc__tag">GDPR</span>
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: Guess the Percent (Android) — effective at app launch</p>
+                <p>
+                  Rosu Studio ("we", "our", or "us") operates the Guess the Percent mobile
+                  application (the "Service"). Guess the Percent has no accounts and no onboarding —
+                  we do not collect personal information such as your name or email address.
+                </p>
+
+                <h3>1. Information we collect</h3>
+                <ul>
+                  <li><strong>No account data:</strong> the app has no sign-up, no accounts and no profiles. We never receive your name, email address or contact details.</li>
+                  <li><strong>Analytics data:</strong> the app uses Firebase Analytics to collect aggregate usage statistics (such as which screens are used and general device information) to help us improve the game.</li>
+                  <li><strong>Advertising data:</strong> the app displays ads served by Google AdMob. AdMob may process device identifiers (such as the advertising ID) to serve and measure ads, in accordance with Google's policies.</li>
+                </ul>
+
+                <h3>2. Advertising and consent</h3>
+                <p>
+                  Ads are served by <strong>Google AdMob</strong>. Where required (including in the
+                  EU/EEA and UK), the app requests your consent through Google's User Messaging
+                  Platform (UMP) before personalized ads are shown, in line with GDPR requirements.
+                  You can decline personalized advertising through that consent flow. Learn how
+                  Google uses data at
+                  <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.
+                </p>
+
+                <h3>3. Purchases</h3>
+                <p>
+                  The app offers an optional subscription and a one-time lifetime purchase. All
+                  payments are processed entirely by Google Play — we never see or store your
+                  payment details.
+                </p>
+
+                <h3>4. Third-party services</h3>
+                <ul>
+                  <li><strong>Google AdMob</strong> (advertising) — <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob privacy information</a></li>
+                  <li><strong>Firebase Analytics</strong> (aggregate usage statistics) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+                  <li><strong>Google Play Billing</strong> (payments) — governed by Google's Privacy Policy</li>
+                </ul>
+
+                <h3>5. Data retention</h3>
+                <p>
+                  Analytics data is retained in aggregate form according to Firebase Analytics
+                  retention settings. Because the app collects no personal account data, there is no
+                  personal profile to retain or delete on our side.
+                </p>
+
+                <h3>6. Children's privacy</h3>
+                <p>
+                  The Service is not directed to children under 13, and we do not knowingly collect
+                  personal information from children.
+                </p>
+
+                <h3>7. Your rights (GDPR — EU/EEA users)</h3>
+                <p>
+                  You may withdraw or change your advertising consent at any time via the app's
+                  consent settings. For any privacy question or request, contact us at
+                  <span class="todo">[TODO: email contact]</span>; we will respond within 30 days.
+                  The legal bases for processing are consent (personalized advertising) and
+                  legitimate interest (aggregate analytics and app improvement).
+                </p>
+
+                <h3>8. Changes to this policy</h3>
+                <p>
+                  We may update this Privacy Policy from time to time — including before the app's
+                  public launch — and will reflect changes by updating the "Last updated" date above.
+                </p>
+
+                <h3>9. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> ·
+                  Website: <a href="contact.html">rosustudio.net/contact</a> ·
+                  Location: Romania, European Union
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <!-- ---------- GTP · Terms ---------- -->
+          <details class="legal-doc" id="guessthepercent-terms">
+            <summary>
+              Terms of Service
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: Guess the Percent (Android) — effective at app launch</p>
+                <p>
+                  Please read these Terms of Service ("Terms") carefully before using the Guess the
+                  Percent mobile application (the "Service") operated by Rosu Studio. By
+                  downloading, installing or using the Service, you agree to be bound by these Terms.
+                </p>
+
+                <h3>1. Use of the Service</h3>
+                <p>
+                  You must be at least 13 years of age to use Guess the Percent. You agree to use
+                  the Service only for lawful purposes.
+                </p>
+
+                <h3>2. Content and sources</h3>
+                <p>
+                  Questions are based on published studies and surveys by third-party organizations
+                  (such as YouGov, Pew Research and Gallup). Statistics are presented for
+                  entertainment and general information; we do not guarantee their continued
+                  accuracy and are not affiliated with or endorsed by these organizations.
+                </p>
+
+                <h3>3. Purchases, subscriptions and ads</h3>
+                <ul>
+                  <li>The app displays advertising served by Google AdMob.</li>
+                  <li>The app offers an optional subscription and a one-time lifetime purchase, processed by Google Play.</li>
+                  <li>Subscriptions renew automatically unless cancelled in your Google Play subscription settings before the renewal date.</li>
+                  <li>Prices may change; changes apply from the next billing period after notice.</li>
+                </ul>
+
+                <h3>4. Intellectual property</h3>
+                <p>
+                  The Service and all its original content, features, design, code and functionality
+                  are owned by Rosu Studio and protected by copyright, trademark and other
+                  intellectual property laws.
+                </p>
+
+                <h3>5. Prohibited conduct</h3>
+                <ul>
+                  <li>Using automated scripts, bots or other tools to interact with the Service</li>
+                  <li>Attempting unauthorized access to any part of the Service or its backend</li>
+                  <li>Circumventing advertising or billing mechanisms</li>
+                  <li>Reverse-engineering, decompiling or disassembling the app</li>
+                </ul>
+
+                <h3>6. Disclaimer of warranties</h3>
+                <p>
+                  The Service is provided "as is" and "as available", without warranties of any
+                  kind, express or implied.
+                </p>
+
+                <h3>7. Limitation of liability</h3>
+                <p>
+                  To the maximum extent permitted by law, Rosu Studio shall not be liable for any
+                  indirect, incidental, special, consequential or punitive damages arising from your
+                  use of or inability to use the Service. Our total liability shall not exceed the
+                  amount you paid us in the 12 months prior to the claim.
+                </p>
+
+                <h3>8. Service availability and changes</h3>
+                <p>
+                  We may modify, suspend or discontinue any part of the Service at any time. We may
+                  update these Terms at any time; continued use after changes constitutes acceptance.
+                </p>
+
+                <h3>9. Governing law</h3>
+                <p>
+                  These Terms are governed by the laws of Romania. Any disputes shall be resolved in
+                  the competent courts of Romania. If you are an EU consumer, you also benefit from
+                  mandatory provisions of the law of your country of residence.
+                </p>
+
+                <h3>10. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> ·
+                  Website: <a href="contact.html">rosustudio.net/contact</a>
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <!-- ---------- GTP · Refund ---------- -->
+          <details class="legal-doc" id="guessthepercent-refund">
+            <summary>
+              Refund Policy
+              <span class="chev"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="legal-doc__body">
+              <div class="prose">
+                <p class="legal-meta">Last updated: July 7, 2026 · Applies to: Guess the Percent (Android) — effective at app launch</p>
+
+                <h3>1. Free with ads, optional purchases</h3>
+                <p>
+                  Guess the Percent is free to download and play, supported by advertising. The app
+                  offers an optional subscription and a one-time lifetime purchase.
+                </p>
+
+                <h3>2. Google Play refund process</h3>
+                <p>
+                  All purchases are processed by Google Play. Google's standard refund policy
+                  applies: you may request a refund within 48 hours of purchase directly through
+                  Google Play.
+                </p>
+                <ol>
+                  <li>Open the Google Play Store app</li>
+                  <li>Tap your profile icon → "Payments &amp; subscriptions" → "Budget &amp; history"</li>
+                  <li>Find the transaction and tap "Refund"</li>
+                </ol>
+                <p>
+                  Alternatively, visit
+                  <a href="https://play.google.com/store/account/orderhistory" target="_blank" rel="noopener">play.google.com/store/account/orderhistory</a>.
+                </p>
+
+                <h3>3. Subscriptions</h3>
+                <ul>
+                  <li>You can cancel a subscription at any time in your Google Play subscription settings; access continues until the end of the paid period.</li>
+                  <li>Cancelling stops future renewals but does not automatically refund the current period.</li>
+                  <li>Uninstalling the app does not cancel a subscription.</li>
+                </ul>
+
+                <h3>4. Refund eligibility</h3>
+                <p><strong>We support refunds for:</strong></p>
+                <ul>
+                  <li>Accidental purchases made within 48 hours</li>
+                  <li>Purchases that did not deliver the promised content due to a technical error</li>
+                  <li>Duplicate charges for the same purchase</li>
+                </ul>
+                <p><strong>We do not offer refunds for:</strong></p>
+                <ul>
+                  <li>Requests made more than 14 days after purchase (unless required by law)</li>
+                  <li>Dissatisfaction after the content was delivered as described</li>
+                  <li>Partially used subscription periods, except where required by law</li>
+                </ul>
+
+                <h3>5. EU consumer rights</h3>
+                <p>
+                  If you are an EU consumer, you may have a 14-day right of withdrawal for digital
+                  content purchases, unless the content has been accessed or consumed after explicit
+                  consent and acknowledgment that the right of withdrawal is waived upon delivery.
+                  This policy does not override your statutory rights.
+                </p>
+
+                <h3>6. Contact</h3>
+                <p>
+                  Email: <span class="todo">[TODO: email contact]</span> — subject line "Refund
+                  Request". Include your Google account email, the item purchased, the purchase date
+                  and a brief description of the issue.
+                </p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="nav__logo" aria-label="Rosu Studio home">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ftG" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF6B70"/><stop offset="100%" stop-color="#C4363B"/></linearGradient></defs><path d="M12 8 H25 V56 H12 Z" fill="url(#ftG)"/><path d="M25 8 H36 C44.837 8 52 15.163 52 24 C52 32.837 44.837 40 36 40 H25 V29 H36 C38.761 29 41 26.761 41 24 C41 21.239 38.761 19 36 19 H25 Z" fill="url(#ftG)"/><path d="M33.5 40 H45 L56 56 H42.5 Z" fill="url(#ftG)"/></svg>
+            Rosu&nbsp;<em>Studio</em>
+          </a>
+          <p class="footer__tagline">Independent one-person studio from Romania. Android apps built with Flutter, designed with intent.</p>
+        </div>
+        <div>
+          <div class="footer__col-title">Apps</div>
+          <ul class="footer__links">
+            <li><a href="streaklife.html"><span class="dot dot--sl"></span>StreakLife</a></li>
+            <li><a href="wouldyouever.html"><span class="dot dot--wye"></span>Would You Ever</a></li>
+            <li><a href="guessthepercent.html"><span class="dot dot--gtp"></span>Guess the Percent</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Legal</div>
+          <ul class="footer__links">
+            <li><a href="legal.html">Legal hub</a></li>
+            <li><a href="legal.html#streaklife-privacy">StreakLife privacy</a></li>
+            <li><a href="legal.html#streaklife-terms">Terms of service</a></li>
+            <li><a href="legal.html#streaklife-refund">Refund policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Rosu Studio. All rights reserved.</span>
+        <span><span class="roșu">roșu</span> means red · made in Romania by Răzvan Roșu</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

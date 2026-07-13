@@ -1,60 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 160" width="680" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 96" width="460" height="96">
+  <!-- ROSU STUDIO wordmark — for dark surfaces -->
   <defs>
-    <linearGradient id="wbgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C4956A"/>
-      <stop offset="100%" stop-color="#D4845A"/>
-    </linearGradient>
-    <linearGradient id="winnerGrad" x1="50%" y1="0%" x2="50%" y2="100%">
-      <stop offset="0%" stop-color="#D4845A" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#C4956A" stop-opacity="0.15"/>
-    </linearGradient>
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C4956A"/>
-      <stop offset="100%" stop-color="#D4845A"/>
+    <linearGradient id="wmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B70"/>
+      <stop offset="100%" stop-color="#C4363B"/>
     </linearGradient>
   </defs>
 
-  <!-- Icon background -->
-  <rect x="0" y="8" width="144" height="144" rx="32" ry="32" fill="url(#wbgGrad)"/>
-  <rect x="0" y="8" width="144" height="144" rx="32" ry="32" fill="rgba(255,255,255,0.06)"/>
+  <!-- Mark -->
+  <g transform="translate(0 16) scale(1)">
+    <path d="M12 8 H25 V56 H12 Z" fill="url(#wmGrad)"/>
+    <path d="M25 8 H36 C44.837 8 52 15.163 52 24 C52 32.837 44.837 40 36 40 H25 V29 H36 C38.761 29 41 26.761 41 24 C41 21.239 38.761 19 36 19 H25 Z" fill="url(#wmGrad)"/>
+    <path d="M33.5 40 H45 L56 56 H42.5 Z" fill="url(#wmGrad)"/>
+  </g>
 
-  <!-- Outer flame -->
-  <path d="
-    M72 26
-    C72 26 36 72 36 104
-    C36 127 52 144 72 144
-    C92 144 108 127 108 104
-    C108 72 72 26 72 26 Z
-  " fill="white" opacity="0.95"/>
-
-  <!-- Inner flame -->
-  <path d="
-    M72 64
-    C72 64 54 90 54 107
-    C54 119 62 128 72 128
-    C82 128 90 119 90 107
-    C90 90 72 64 72 64 Z
-  " fill="url(#winnerGrad)"/>
-
-  <!-- Studio name -->
-  <text
-    x="176"
-    y="88"
-    font-family="'Nunito', 'Inter', system-ui, sans-serif"
-    font-size="62"
-    font-weight="800"
-    letter-spacing="-1.5"
-    fill="url(#textGrad)"
-  >Rosu Studio</text>
+  <!-- Name -->
+  <text x="80" y="57" font-family="'Space Grotesk','Inter',system-ui,sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#F2F0ED">Rosu<tspan fill="#A8A49D" font-weight="500"> Studio</tspan></text>
 
   <!-- Tagline -->
-  <text
-    x="178"
-    y="120"
-    font-family="'Inter', system-ui, sans-serif"
-    font-size="22"
-    font-weight="500"
-    letter-spacing="1.5"
-    fill="#7A6A5A"
-  >INDIE MOBILE STUDIO</text>
+  <text x="82" y="82" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" letter-spacing="4" fill="#6C6862">INDEPENDENT ANDROID STUDIO</text>
 </svg>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Guess the Percent — Daily Trivia Game with Real Statistics | Rosu Studio</title>
+  <meta name="description" content="Guess the Percent is a daily Android game: one question a day from real studies by YouGov, Pew and Gallup. Slide from 0 to 100, lock in your guess and watch the animated reveal. No account needed. Coming soon to Google Play.">
+  <meta name="google-site-verification" content="tO8devQjAhPxuHpoqpSf0YH9aqlecBzkyjVMnAezQ7E">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://rosustudio.net/guessthepercent.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rosustudio.net/guessthepercent.html">
+  <meta property="og:title" content="Guess the Percent — Daily Trivia with Real Statistics">
+  <meta property="og:description" content="One question a day from real YouGov, Pew and Gallup studies. Slide 0–100, guess, and see how close you got. Coming soon to Google Play.">
+  <meta property="og:image" content="https://rosustudio.net/og-image.png">
+  <meta property="og:site_name" content="Rosu Studio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guess the Percent — Daily Trivia with Real Statistics">
+  <meta name="twitter:description" content="A daily guessing game built on real studies. Slide 0–100 and see how well you know the world.">
+  <meta name="twitter:image" content="https://rosustudio.net/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Guess the Percent",
+    "operatingSystem": "ANDROID",
+    "applicationCategory": "GameApplication",
+    "author": { "@type": "Organization", "name": "Rosu Studio", "url": "https://rosustudio.net" },
+    "url": "https://rosustudio.net/guessthepercent.html",
+    "description": "Daily guessing game based on real statistics from YouGov, Pew Research and Gallup studies. Slide from 0 to 100 and see how close your intuition gets. In development, coming soon to Google Play."
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-accent="guessthepercent">
+
+  <!-- ================= NAV ================= -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Rosu Studio home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="nvG" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF6B70"/><stop offset="100%" stop-color="#C4363B"/></linearGradient></defs><path d="M12 8 H25 V56 H12 Z" fill="url(#nvG)"/><path d="M25 8 H36 C44.837 8 52 15.163 52 24 C52 32.837 44.837 40 36 40 H25 V29 H36 C38.761 29 41 26.761 41 24 C41 21.239 38.761 19 36 19 H25 Z" fill="url(#nvG)"/><path d="M33.5 40 H45 L56 56 H42.5 Z" fill="url(#nvG)"/></svg>
+        Rosu&nbsp;<em>Studio</em>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav__dropdown-wrap">
+          <button class="nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+            Apps
+            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <ul class="nav__dropdown" role="menu">
+            <li><a href="streaklife.html" role="menuitem"><span class="dot dot--sl"></span>StreakLife</a></li>
+            <li><a href="wouldyouever.html" role="menuitem"><span class="dot dot--wye"></span>Would You Ever</a></li>
+            <li><a href="guessthepercent.html" role="menuitem"><span class="dot dot--gtp"></span>Guess the Percent</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="legal.html">Legal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="index.html#apps" class="btn btn--red nav__cta" style="padding:9px 20px;font-size:0.82rem;">Our Apps</a>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav__mobile" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <span class="nav__mobile-group">Apps</span>
+      <a href="streaklife.html"><span class="dot dot--sl"></span>StreakLife</a>
+      <a href="wouldyouever.html"><span class="dot dot--wye"></span>Would You Ever</a>
+      <a href="guessthepercent.html"><span class="dot dot--gtp"></span>Guess the Percent</a>
+      <span class="nav__mobile-group">Studio</span>
+      <a href="about.html">About</a>
+      <a href="legal.html">Legal</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="section" style="min-height:92svh;display:flex;align-items:center;padding-top:calc(var(--nav-h) + 40px);" aria-label="Guess the Percent intro">
+      <div class="backdrop">
+        <div class="orb orb--accent"></div>
+        <div class="orb orb--low"></div>
+      </div>
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="split">
+          <div>
+            <span class="status reveal">In development · coming soon</span>
+            <h1 class="display-xl reveal mt-3" style="--d:0.08s;">
+              Guess the <span class="grad-accent">Percent</span>
+            </h1>
+            <p class="lead reveal mt-2" style="--d:0.14s;">
+              One question a day, drawn from real studies by YouGov, Pew Research and Gallup.
+              Slide from 0 to 100, lock in your guess — and watch the animated reveal show you
+              how well you actually know the world.
+            </p>
+            <div class="stack-actions mt-4 reveal" style="--d:0.22s;">
+              <span class="store-soon" aria-disabled="true" title="Store link will be added at launch">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 20.5L14 12 3 3.5V20.5Z" fill="currentColor"/><path d="M16 10L4 3.5L14 12L4 20.5L16 14L18.5 12.5L16 10Z" fill="currentColor" opacity="0.6"/></svg>
+                <span>Coming soon to<strong>Google Play</strong></span>
+              </span>
+              <a href="#features" class="btn btn--ghost">How it works</a>
+            </div>
+            <p class="reveal mt-3" style="--d:0.28s;font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.1em;color:var(--text-3);">
+              ANDROID · NO ACCOUNT NEEDED · ONE ROUND A DAY
+            </p>
+          </div>
+
+          <div class="reveal reveal--right" style="display:flex;justify-content:center;">
+            <div class="phone">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <div class="shot">
+                  <div class="shot__icon" aria-hidden="true">📊</div>
+                  <div class="shot__label">Guess the Percent — slider screen<br>app screenshot</div>
+                  <span class="shot__todo">[TODO: screenshot 1080×2400]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section section--raised" id="features" aria-labelledby="gtp-features">
+      <div class="container">
+        <div class="center" style="max-width:620px;margin-inline:auto;margin-bottom:56px;">
+          <p class="eyebrow reveal">Features</p>
+          <h2 class="display-lg reveal mt-2" id="gtp-features" style="--d:0.08s;">Real studies.<br>Your intuition. Daily.</h2>
+        </div>
+        <div class="grid-3">
+          <div class="tile reveal">
+            <div class="tile__icon" aria-hidden="true">📅</div>
+            <div class="tile__title">One round a day</div>
+            <p class="tile__desc">A single daily question keeps the game fresh — and gives everyone the same challenge.</p>
+          </div>
+          <div class="tile reveal" style="--d:0.08s;">
+            <div class="tile__icon" aria-hidden="true">🔬</div>
+            <div class="tile__title">Real statistics</div>
+            <p class="tile__desc">Every answer comes from actual published studies by YouGov, Pew Research and Gallup.</p>
+          </div>
+          <div class="tile reveal" style="--d:0.16s;">
+            <div class="tile__icon" aria-hidden="true">🎚️</div>
+            <div class="tile__title">The 0–100 slider</div>
+            <p class="tile__desc">Drag, feel the number, commit. The slider makes every guess satisfyingly tactile.</p>
+          </div>
+          <div class="tile reveal">
+            <div class="tile__icon" aria-hidden="true">✨</div>
+            <div class="tile__title">Animated reveal</div>
+            <p class="tile__desc">The real percentage animates in next to your guess — triumph and heartbreak, daily.</p>
+          </div>
+          <div class="tile reveal" style="--d:0.08s;">
+            <div class="tile__icon" aria-hidden="true">🗓️</div>
+            <div class="tile__title">Monthly calendar</div>
+            <p class="tile__desc">Track your daily rounds on a monthly calendar and keep your playing streak alive.</p>
+          </div>
+          <div class="tile reveal" style="--d:0.16s;">
+            <div class="tile__icon" aria-hidden="true">🧠</div>
+            <div class="tile__title">Demographic fun facts</div>
+            <p class="tile__desc">After the reveal, see how different groups answered — the demographics behind the data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section" aria-labelledby="gtp-how">
+      <div class="container">
+        <div class="split split--flip">
+          <div>
+            <p class="eyebrow reveal">The loop</p>
+            <h2 class="display-lg reveal mt-2" id="gtp-how" style="--d:0.08s;">How close<br>can you get?</h2>
+            <div class="mt-4">
+              <div class="frow reveal">
+                <div class="frow__icon" aria-hidden="true">1</div>
+                <div>
+                  <div class="frow__title">Read today's question</div>
+                  <p class="frow__desc">"What percentage of people…?" — a real question from a real published study.</p>
+                </div>
+              </div>
+              <div class="frow reveal" style="--d:0.1s;">
+                <div class="frow__icon" aria-hidden="true">2</div>
+                <div>
+                  <div class="frow__title">Slide your guess</div>
+                  <p class="frow__desc">Move the slider anywhere from 0 to 100 and lock it in. Trust your gut — or don't.</p>
+                </div>
+              </div>
+              <div class="frow reveal" style="--d:0.2s;">
+                <div class="frow__icon" aria-hidden="true">3</div>
+                <div>
+                  <div class="frow__title">Watch the reveal</div>
+                  <p class="frow__desc">The true percentage animates in, plus demographic fun facts. Come back tomorrow for the next round.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal reveal--left" style="display:flex;justify-content:center;">
+            <div class="phone">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <div class="shot">
+                  <div class="shot__icon" aria-hidden="true">🗓️</div>
+                  <div class="shot__label">Monthly calendar screen<br>app screenshot</div>
+                  <span class="shot__todo">[TODO: screenshot 1080×2400]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DATA & PRIVACY ================= -->
+    <section class="section section--raised section--tight" aria-labelledby="gtp-privacy">
+      <div class="container">
+        <div class="card card--static" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;">
+          <div style="max-width:60ch;">
+            <h2 class="display-sm" id="gtp-privacy" style="margin-bottom:10px;">No account. No onboarding. Nothing personal.</h2>
+            <p class="muted" style="font-size:0.93rem;">
+              Guess the Percent collects <strong style="color:var(--text);">no personal data</strong> — there are
+              no accounts and no sign-up. The app shows ads via <strong style="color:var(--text);">Google
+              AdMob</strong> (with consent requested where required) and uses
+              <strong style="color:var(--text);">Firebase Analytics</strong> for aggregate usage statistics.
+            </p>
+          </div>
+          <a href="legal.html#guessthepercent-privacy" class="btn btn--ghost">Read the privacy policy <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ARTICLE (SEO) ================= -->
+    <section class="section" aria-labelledby="gtp-article">
+      <div class="container">
+        <p class="eyebrow reveal">Why Guess the Percent</p>
+        <h2 class="display-lg reveal mt-2" id="gtp-article" style="--d:0.08s;">A daily reality check,<br>disguised as a game.</h2>
+        <article class="prose mt-4 reveal" style="--d:0.12s;">
+          <p>
+            How many people say they'd survive a week without their phone? What percentage of
+            adults believe in ghosts? We all carry confident intuitions about questions like
+            these — and they're usually wrong in fascinating ways. <strong>Guess the
+            Percent</strong> turns that gap between intuition and reality into a daily game.
+          </p>
+          <h3>Built on real data</h3>
+          <p>
+            Every question in the game is sourced from real published studies by respected polling
+            organizations: <strong>YouGov</strong>, <strong>Pew Research</strong> and
+            <strong>Gallup</strong>. That's the difference between trivia and insight — when the
+            reveal hits, you're not learning a made-up number, you're learning something true
+            about how people think and live.
+          </p>
+          <h3>One question a day, on purpose</h3>
+          <p>
+            Like the best daily games, Guess the Percent gives everyone the same single round each
+            day. The monthly calendar tracks which days you've played, turning the habit of one
+            thoughtful guess a day into a streak worth keeping. After each reveal, demographic fun
+            facts show how different groups answered the same question.
+          </p>
+          <h3>Frictionless and honest</h3>
+          <p>
+            There is no account to create and no onboarding to click through — you open the app
+            and play. The game is supported by ads served through Google AdMob, with consent
+            requested where required, and offers an optional subscription or one-time lifetime
+            purchase. Exactly what data is and isn't touched is spelled out in the
+            <a href="legal.html#guessthepercent-privacy">privacy policy</a>.
+          </p>
+          <h3>Coming soon</h3>
+          <p>
+            Guess the Percent is in development and approaching launch on Google Play. The store
+            link will appear here the moment it's live. In the meantime, check out
+            <a href="streaklife.html">StreakLife</a> and
+            <a href="wouldyouever.html">Would You Ever</a>, or
+            <a href="contact.html">say hello</a>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section section--tight" aria-labelledby="gtp-cta">
+      <div class="container">
+        <div class="cta reveal">
+          <h2 class="display-md" id="gtp-cta">Think you know the world?</h2>
+          <p>Guess the Percent is in development and coming soon to Google Play.</p>
+          <div class="cta__actions">
+            <span class="store-soon" aria-disabled="true" title="Store link will be added at launch">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 20.5L14 12 3 3.5V20.5Z" fill="currentColor"/><path d="M16 10L4 3.5L14 12L4 20.5L16 14L18.5 12.5L16 10Z" fill="currentColor" opacity="0.6"/></svg>
+              <span>Coming soon to<strong>Google Play</strong></span>
+            </span>
+            <a href="contact.html" class="btn btn--ghost">Contact the developer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="nav__logo" aria-label="Rosu Studio home">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ftG" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF6B70"/><stop offset="100%" stop-color="#C4363B"/></linearGradient></defs><path d="M12 8 H25 V56 H12 Z" fill="url(#ftG)"/><path d="M25 8 H36 C44.837 8 52 15.163 52 24 C52 32.837 44.837 40 36 40 H25 V29 H36 C38.761 29 41 26.761 41 24 C41 21.239 38.761 19 36 19 H25 Z" fill="url(#ftG)"/><path d="M33.5 40 H45 L56 56 H42.5 Z" fill="url(#ftG)"/></svg>
+            Rosu&nbsp;<em>Studio</em>
+          </a>
+          <p class="footer__tagline">Independent one-person studio from Romania. Android apps built with Flutter, designed with intent.</p>
+        </div>
+        <div>
+          <div class="footer__col-title">Apps</div>
+          <ul class="footer__links">
+            <li><a href="streaklife.html"><span class="dot dot--sl"></span>StreakLife</a></li>
+            <li><a href="wouldyouever.html"><span class="dot dot--wye"></span>Would You Ever</a></li>
+            <li><a href="guessthepercent.html"><span class="dot dot--gtp"></span>Guess the Percent</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Legal</div>
+          <ul class="footer__links">
+            <li><a href="legal.html">Legal hub</a></li>
+            <li><a href="legal.html#guessthepercent-privacy">Guess the Percent privacy</a></li>
+            <li><a href="legal.html#guessthepercent-terms">Terms of service</a></li>
+            <li><a href="legal.html#guessthepercent-refund">Refund policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Rosu Studio. All rights reserved.</span>
+        <span><span class="roșu">roșu</span> means red · made in Romania by Răzvan Roșu</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
